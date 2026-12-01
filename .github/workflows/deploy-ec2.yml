@@ -3,7 +3,7 @@ name: Test, publish and deploy usercontrol to EC2
 on:
   push:
     branches:
-      - dev
+      - main
   workflow_dispatch:
 
 permissions:
