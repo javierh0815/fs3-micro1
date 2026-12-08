@@ -28,6 +28,8 @@
 	</scm>
 	<properties>
 	    <java.version>21</java.version>
+		<sonar.organization>javierh0815</sonar.organization>
+    	<sonar.projectKey>javierh0815_usercontrol</sonar.projectKey>
 	    <sonar.coverage.jacoco.xmlReportPaths>${project.basedir}/target/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
 	</properties>
 	<dependencies>
