@@ -11,7 +11,7 @@
 	<groupId>com.fullstack3</groupId>
 	<artifactId>usercontrol</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
+	<name>usercontrol</name>
 	<description/>
 	<url/>
 	<licenses>
@@ -128,6 +128,7 @@
 			            <exclude>**/model/**</exclude>
 			            <exclude>**/entity/**</exclude>
 			            <exclude>**/config/**</exclude>
+						<exclude>**/*Application.java</exclude>
 			        </excludes>
 			    </configuration>
 			    <executions>
